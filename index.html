@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon.png">
+<title>ノヴァ・ガリア連邦</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<style>
+/* ===========================
+   背景
+=========================== */
+.parallax{
+  background-image:url('images/thumb-1920-911883.jpg');
+  background-attachment:fixed;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+.parallax::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 50% 50%,rgba(255,200,50,.7),transparent 60%);
+  animation:firePulse 2s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes firePulse{
+  0%,100%{opacity:.3}
+  50%{opacity:.8}
+}
+
+/* ===========================
+   白薔薇
+=========================== */
+.falling-rose{
+  position:absolute;
+  top:-50px;
+  background-image:url('images/white-rose.png');
+  background-size:contain;
+  background-repeat:no-repeat;
+  pointer-events:none;
+  animation:fall linear infinite;
+  z-index:5;
+}
+@keyframes fall{
+  0%{transform:translateY(0) rotate(0)}
+  100%{transform:translateY(110vh) rotate(360deg)}
+}
+
+/* ===========================
+   ナビ
+=========================== */
+.icon{max-width:5%;margin-left:24px}
+.space-x-6{margin:0 100px}
+.space-x-6 a{margin:25px !important}
+
+body{
+  margin:0;
+  background:black;
+}
+
+</style>
+</head>
+
+<body class="font-sans text-white">
+
+
+<!-- ================= HEADER ================= -->
+<header class="fixed top-0 left-0 w-full z-50 bg-black bg-opacity-50 p-4 flex justify-between items-center">
+  <img src="images/nova-garia.png" class="icon">
+  <nav class="space-x-6">
+    <a href="index.html">Home</a>
+    <a href="characters.html">Characters</a>
+    <a href="history.html">History</a>
+    <a href="story.html">Story</a>
+  </nav>
+</header>
+
+<audio id="bgm" autoplay loop src="music/Nova Gallia À jamais.mp3"></audio>
+
+<!-- ================= HERO ================= -->
+<section class="parallax h-screen flex items-center justify-center">
+<div class="container mx-auto flex flex-col md:flex-row items-center justify-between px-6 relative z-10">
+
+<div class="md:w-1/2 flex justify-center">
+<img src="images/Lucile.png" class="max-h-[80vh] drop-shadow-lg">
+</div>
+
+<div class="md:w-1/2 text-center md:text-left mt-8 md:mt-0">
+<h2 class="text-4xl md:text-5xl font-serif mb-4 drop-shadow-md">
+命を燃やして世界を照らす、<br class="hidden md:block">
+Nova Gallia Federation
+</h2>
+<p class="text-lg md:text-xl text-gray-200 mb-6">
+犠牲を越えて、未来を刻め。
+</p>
+<a href="#story" class="bg-red-800 px-6 py-3 rounded-lg hover:bg-red-600 transition">
+詳しく見る
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- ================= STORY ================= -->
+<section id="story" class="bg-gray-900 py-20 px-6">
+<div class="max-w-5xl mx-auto text-center">
+<h3 class="text-3xl font-serif mb-8">
+レオナ・ヴァロワの物語 ―建国の礎―
+</h3>
+<p class="text-gray-300 leading-relaxed text-lg">
+レオナ・ヴァロワは、幼少期から特別な教育を受けることとなった。国家育成計画「白薔薇計画」の選抜を受け、ヴァロワ聖廟学院に送られた彼女は、国家を導くための訓練に明け暮れた。<br>
+        思想教育、弁論術、裁判、プロパガンダ、戦略学――そのすべてが、彼女を国家を統一する指導者へと育てるために用意された学びだった。<br>
+        師の言葉が常に彼女を支えていた。<br>
+        <br>
+        「あなたの言葉一つで、民は希望を見出す。覚悟を忘れるな。」<br>
+        <br>
+        その言葉は、彼女の心に深く刻まれ、常に心の中で繰り返された。<br>
+        <br>
+        成長したレオナは、次第に民衆の前に立つようになり、統一国家建設のためにその声を上げた。彼女の演説には力があり、誰もがその言葉に引き寄せられた。民は彼女に希望を見出し、彼女の情熱に共鳴した。<br>
+        <br>
+        「国家の礎は、民の心と、私自身の覚悟にある。」<br>
+        <br>
+        その宣言は、単なる言葉以上のものだった。レオナは自らの命を国家の礎として捧げる覚悟を示し、その命が尽きようとも、理想を実現することに迷いはなかった。彼女の決意は確固たるものであり、その姿勢は民に希望を与えた。<br>
+        <br>
+        しかし、理想の実現には多くの障害が立ちはだかる。反対勢力の圧力は日に日に強くなり、ついにはレオナをガリア連合本都の大広場に引き出すこととなった。<br>
+        そこには民衆、連邦諸国の代表者、そして監視する貴族たちが集まり、レオナの命運を見守っていた。火刑台の前に立つ彼女の目には、恐れも迷いもなかった。<br>
+        <br>
+        そして、彼女は静かに、そして力強く言葉を発した。<br>
+        <br>
+        「民よ、聞け。恐れるな。私はここに立つ。私の命は燃え尽きるだろう。<br>
+        だが、恐れることはない。我らが手に宿る理想は、私の血と共に蒔かれた。<br>
+        今日この身が灰となろうとも、明日、あなたたちの手で芽吹くだろう。<br>
+        闇を恐れるな、光を信じよ。国を、民を、そして未来を信じよ。」<br>
+        <br>
+        火が彼女の体を包み込み、その命は燃え尽きた。しかし、その言葉は決して消えることなく、聴衆の心に深く刻まれた。その時、彼女の命が燃え尽きても、彼女の理想は民の中で生き続けることとなった。<br>
+        <br>
+        レオナの死は単なる命の終わりではなかった。それは、国家建設の礎として、後の時代に深く影響を与えることとなる。<br>
+        「犠牲と覚悟による理想の実現」という彼女の理念は、後世の指導者たちの精神的支柱となり、国家運営を導く力となった。<br>
+        彼女の言葉「Les graines sont semées！（種は蒔かれた！）」は神話のように語り継がれ、指導者たちはその言葉に自らの使命を重ね、未来を築いていった。<br>
+        <br>
+        彼女の死は決して無駄ではなかった。むしろ、その犠牲こそが、後に続く者たちにとっての灯火となり、理想を追い求める力となった。国家の礎は、彼女の覚悟とともに永遠に受け継がれたのである。<br>                                    
+    </p>
+</div>
+</section>
+
+<!-- ================= DETAIL 1 ================= -->
+<section class="bg-black py-24 px-6">
+<div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+<img src="images/introduction/VALOIS WINE.png" class="rounded-xl shadow-2xl" alt=" Valois Wine">
+<div class="backdrop-blur-md bg-white/5 p-10 rounded-2xl border border-white/10">
+<h3 class="text-3xl font-serif mb-4">ヴァロアワイン ― Valois Wine</h3>
+<p class="text-gray-300">
+	  ヴァロアワインは、ノヴァ・ガリア連邦の精神を象徴する特産品で、国家の理念「犠牲と覚悟」を体現しています。<br>
+          深紅の色合いと豊かな香りを持ち、国家行事や儀式で重要な役割を果たします。<br>
+          リュシル・ペトロワをはじめとする指導者たちに愛され、国の栄光と理想を祝うワインとして、歴史を刻み続けています。<br></p>
+</div>
+</div>
+</section>
+
+<section class="bg-black py-24 px-6">
+<div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+<img src="images/introduction/Valley.png" class="rounded-xl shadow-2xl" alt=" Flame's Gorge">
+<div class="backdrop-blur-md bg-white/5 p-10 rounded-2xl border border-white/10">
+<h3 class="text-3xl font-serif mb-4">聖火の峡谷 ― Flame's Gorge</h3>
+<p class="text-gray-300">
+	  聖火の峡谷は、国家の理念である「犠牲と覚悟」の象徴的な場所であり、古代の戦士たちが国家のために捧げた命が焼き尽くされた場所として伝えられています。<br>
+          峡谷の深い谷底には、今もなお熱い火が灯り、絶え間なく燃え続ける聖なる焰が現代のガリア人に「光を信じよ」の教えを伝えています。<br>
+          訪れる者は、心の中で熱き誓いを立てることを求められます。<br>
+</p>
+</div>
+</div>
+</section>
+
+<section class="bg-black py-24 px-6">
+<div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+<img src="images/introduction/Sacer Ignis.png" class="rounded-xl shadow-2xl" alt="Sacer Ignis">
+<div class="backdrop-blur-md bg-white/5 p-10 rounded-2xl border border-white/10">
+<h3 class="text-3xl font-serif mb-4">聖火教 ― Sacer Ignis</h3>
+<p class="text-gray-300">
+	  命を燃やして世界を照らす」ことを教義としている。<br>
+            教会は政治機関にも強く結びついており、<br>
+            政治指導者は「聖火の器（Vas Ignis）」と呼ばれ、聖職的存在とされる。<br>
+</p>
+</div>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-black bg-opacity-80 py-8">
+<div class="max-w-6xl mx-auto text-center text-gray-300">
+© 2026 Nova Gallia Federation
+</div>
+</footer>
+
+
+<!-- ================= JS ================= -->
+<script>
+/* 白薔薇 */
+for(let i=0;i<20;i++){
+  const rose=document.createElement('div');
+  rose.classList.add('falling-rose');
+  const size=Math.random()*30+20;
+  rose.style.width=`${size}px`;
+  rose.style.height=`${size}px`;
+  rose.style.left=`${Math.random()*100}%`;
+  rose.style.animationDelay=`${Math.random()*5}s`;
+  rose.style.animationDuration=`${Math.random()*5+8}s`;
+  rose.style.opacity=Math.random()*.5+.2;
+  document.body.appendChild(rose);
+}
+
+  const links = document.querySelectorAll('nav a[data-page]');
+    const pages = document.querySelectorAll('.page');
+
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const pageId = link.getAttribute('data-page');
+
+        pages.forEach(p => p.classList.add('hidden'));
+        document.getElementById(pageId).classList.remove('hidden');
+
+        // optional: URLも更新
+        window.history.pushState({page: pageId}, '', pageId+'.html');
+      });
+    });
+
+    // 戻る/進むに対応
+    window.addEventListener('popstate', e => {
+      if(e.state && e.state.page){
+        pages.forEach(p => p.classList.add('hidden'));
+        document.getElementById(e.state.page).classList.remove('hidden');
+      }
+    });
+
+    // BGMボリューム
+    const bgm = document.getElementById('bgm');
+    bgm.volume = 0.2;
+    bgm.play();
+</script>
+
+</body>
+</html>

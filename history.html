@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.png">
+  <title>Lucile Petrowa - ノヴァ・ガリア連邦</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* ページ背景と光パルス */
+    .character-section {
+      position: relative;
+      overflow: hidden;
+      background-image: url('images/thumb-1920-911883.jpg'); /* 戦火背景 */
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    .character-section::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 200, 50, 0.4), transparent 60%);
+      animation: fire-pulse 2s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @keyframes fire-pulse {
+      0%,100% { opacity: 0.3; }
+      50% { opacity: 0.8; }
+    }
+
+    /* 文章・ブロック引用 */
+    .story-text {
+      color: #e5e7eb;
+      max-width: 80rem;
+      line-height: 1.8;
+    }
+
+    .story-text p {
+      margin-bottom: 1.5em;
+    }
+
+    .story-text blockquote {
+      border-left: 4px solid #b91c1c;
+      padding-left: 1rem;
+      font-style: italic;
+      color: #f87171;
+    }
+
+    /* 立ち絵 */
+    .character-img img {
+      max-height: 80vh;
+      filter: drop-shadow(0 0 15px rgba(0,0,0,0.7));
+      position: relative;
+      z-index: 3;
+    }
+    .story-text{
+        background-color: #0000003b;
+        width: 750px !important;
+
+    }
+    .story-text p {
+    margin-bottom: 1.5em;
+    width: 100%; 
+    }
+
+        .icon{
+        max-width: 5% !important;
+        max-width: auto !important;
+        margin-left: 24px !important;
+    }
+
+    html, body {
+    margin: 0;
+    padding: 0;
+    }
+
+
+    .space-x-6{
+        margin-left: 100px;
+        margin-right: 100px;
+        right: 50px;
+    }
+
+    .space-x-6 a{
+        margin: 25px !important;
+    }
+
+    .md\:flex-row {
+        top: 100px !important;
+    }
+
+    .py-16 {
+    padding-bottom: 14rem !important;
+    }
+
+    .md\:w-3\/4 {
+        width: 45% !important;
+    }
+    
+    .timeline {
+    margin-bottom: 0 !important; /* 下の空白を削除 */
+    }
+
+    .history-section {
+    padding-bottom: 0 !important; /* または px-6 py-16 を px-6 pt-16 pb-0 に変更 */
+    }
+
+    footer {
+    margin: 0 !important /* 確実に余白をなくす */
+    }
+
+    .py-16 {
+    padding-top: 13rem !important;
+    }
+
+  </style>
+</head>
+<body class="font-sans">
+
+  <!-- ヘッダー -->
+ <header class="fixed w-full z-50 bg-black bg-opacity-50 p-4 flex justify-between items-center text-white">
+  <img src="images/nova-garia.png" alt="国のアイコン" class="icon">
+  <nav class="space-x-6">
+    <a href="index.html" class="hover:text-red-600 transition">Home</a>
+    <a href="characters.html" class="hover:text-red-600 transition">Characters</a>
+    <a href="history.html   " class="hover:text-red-600 transition">History</a>
+    <a href="story.html" class="hover:text-red-600 transition">Story</a>
+  </nav>
+</header>
+
+<audio id="bgm" autoplay loop src="music/Nova Gallia À jamais.mp3"></audio>
+
+<!-- キャラクターセクション -->
+<section class="history-section bg-gray-900 min-h-screen py-16 px-6 relative">
+  <div class="max-w-6xl mx-auto text-center mb-16">
+    <h1 class="text-5xl font-serif text-white mb-4">ノヴァ・ガリア連邦の歴史</h1>
+    <p class="text-gray-300 text-lg">建国から現代まで、民の希望と覚悟が刻まれた軌跡</p>
+  </div>
+
+  <div class="timeline space-y-16 relative">
+    <!-- 年号・イベント -->
+    <div class="flex flex-col md:flex-row items-center md:items-start">
+      <div class="md:w-1/4 text-right pr-8">
+        <span class="text-red-400 text-2xl font-bold">1400年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">部族・諸侯の時代</h3>
+        <p>部族や諸侯が分立し、交易や宗教を通じて緩やかに連携。統一国家への夢が少しずつ芽生える。</p>
+        <img src="images/history/1400.png" alt="1400" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start md:flex-row-reverse">
+      <div class="md:w-1/4 text-left pl-8">
+        <span class="text-red-400 text-2xl font-bold">1500年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">統一運動の萌芽</h3>
+        <p>知識人や宗教指導者たちが国家理念を説き、文化・教育・交易が活発化。統一国家の原型となる「犠牲と覚悟による理想」の理念が形作られる。</p>
+        <img src="images/history/1500.png" alt="1500" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start">
+      <div class="md:w-1/4 text-right pr-8">
+        <span class="text-red-400 text-2xl font-bold">1550年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">初期統治制度整備</h3>
+        <p>議会制度や軍事同盟、交易協定が成立。初期の指導者候補の思想的基盤が整い、国家統一に向けた土壌が作られる。</p>
+        <img src="images/history/1550.png" alt="1550" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start md:flex-row-reverse">
+      <div class="md:w-1/4 text-left pl-8">
+        <span class="text-red-400 text-2xl font-bold">1600年代初頭</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">白薔薇計画の前身</h3>
+        <p>次代指導者候補の選抜と教育が始まる。思想や戦略、統治学が徹底的に教え込まれ、国家に命を捧げる覚悟が芽生える。</p>
+        <img src="images/history/1600.png" alt="1600" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start">
+      <div class="md:w-1/4 text-right pr-8">
+        <span class="text-red-400 text-2xl font-bold">1620年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">ヴァロワ聖廟学院設立</h3>
+        <p>ヴァロワ聖廟学院が設立され、「白薔薇計画」が本格化。国家理念「犠牲と覚悟による理想実現」が次世代に継承され、指導者候補が育成される。</p>
+        <img src="images/history/1620.png" alt="1620" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start md:flex-row-reverse">
+      <div class="md:w-1/4 text-left pl-8">
+        <span class="text-red-400 text-2xl font-bold">1650年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">建国 & 初代器</h3>
+        <p>レオナ・ヴァロワが初代指導者として建国を果たし、国家理念を体現。民衆に向けた演説で、国家統一の礎を築き上げる。</p>
+        <img src="images/history/1650.png" alt="1650" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start">
+      <div class="md:w-1/4 text-right pr-8">
+        <span class="text-red-400 text-2xl font-bold">1680年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">第二の器</h3>
+        <p>アルバート・コーヴァンが第二の指導者として行政・外交・軍事を整備し、国家の安定化を実現。国家を守る覚悟を誓い、民を導く。</p>
+        <img src="images/history/1680.png" alt="1680" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start md:flex-row-reverse">
+      <div class="md:w-1/4 text-left pl-8">
+        <span class="text-red-400 text-2xl font-bold">1720年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">第三の器</h3>
+        <p>マルグリット・デュランが第三の指導者として、科学技術や兵器開発を推進。国家防衛戦略を強化し、未来を切り開く力として理性と知恵を掲げる。</p>
+        <img src="images/history/1720.png" alt="1720" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start">
+      <div class="md:w-1/4 text-right pr-8">
+        <span class="text-red-400 text-2xl font-bold">1760年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">第四の器</h3>
+        <p>エルヴィーヌ・ル・クロワが第四の指導者として冷静沈着な策略家となり、国家の行政と経済を安定化。民意を統一し、次代への道を開く。</p>
+        <img src="images/history/1760.png" alt="1760" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start md:flex-row-reverse">
+      <div class="md:w-1/4 text-left pl-8">
+        <span class="text-red-400 text-2xl font-bold">1800年代末～1900年代初頭</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">第五の器</h3>
+        <p>リュシル・ペトロワが第五の指導者として登場。思想、演説、戦略で民衆を先導し、現代国家としての外交・軍事・経済基盤を整備。</p>
+        <img src="images/history/1900.png" alt="1900" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start">
+      <div class="md:w-1/4 text-right pr-8">
+        <span class="text-red-400 text-2xl font-bold">2000年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">周辺国との緊張</h3>
+        <p>周辺国との緊張が高まり、外交摩擦や局地戦、経済摩擦が激化。B国、C国、D国との協力を推進し、国家の立場を強化。</p>
+        <img src="images/history/2000.png" alt="2000" class="mt-4 rounded-lg shadow-lg max-h-64">
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start md:flex-row-reverse">
+      <div class="md:w-1/4 text-left pl-8">
+        <span class="text-red-400 text-2xl font-bold">20XX年代</span>
+      </div>
+      <div class="md:w-3/4 bg-black bg-opacity-40 p-6 rounded-lg text-gray-200 story-text">
+        <h3 class="text-2xl font-serif mb-2">第三次世界大戦勃発</h3>
+        <p>第三次世界大戦が勃発し、ノヴァ・ガリア連邦は再び国家の未来をかけた戦争に挑む。国家理念に基づく「覚悟」と「犠牲」を胸に、民と共に未来を切り開く戦いが繰り広げられる。</p>
+      </div>
+    </div>
+
+    <!-- 同じ形式で追加 -->
+  </div>
+  <br>
+</section>
+
+<!-- フッター -->
+  <footer class="bg-black bg-opacity-80 py-8 relative">
+    <div class="max-w-6xl mx-auto text-center text-gray-300">
+      &copy; 2026 Nova Gallia Federation. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+      const links = document.querySelectorAll('nav a[data-page]');
+    const pages = document.querySelectorAll('.page');
+
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const pageId = link.getAttribute('data-page');
+
+        pages.forEach(p => p.classList.add('hidden'));
+        document.getElementById(pageId).classList.remove('hidden');
+
+        // optional: URLも更新
+        window.history.pushState({page: pageId}, '', pageId+'.html');
+      });
+    });
+
+    // 戻る/進むに対応
+    window.addEventListener('popstate', e => {
+      if(e.state && e.state.page){
+        pages.forEach(p => p.classList.add('hidden'));
+        document.getElementById(e.state.page).classList.remove('hidden');
+      }
+    });
+
+    // BGMボリューム
+    const bgm = document.getElementById('bgm');
+    bgm.volume = 0.2;
+    bgm.play();
+  </script>
+</body>
+</html>

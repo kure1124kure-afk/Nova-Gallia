@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.png">
+  <title>Lucile Petrowa - ノヴァ・ガリア連邦</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* ページ背景と光パルス */
+    .character-section {
+      position: relative;
+      overflow: hidden;
+      background-image: url('images/thumb-1920-911883.jpg'); /* 戦火背景 */
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    .character-section::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 200, 50, 0.4), transparent 60%);
+      animation: fire-pulse 2s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @keyframes fire-pulse {
+      0%,100% { opacity: 0.3; }
+      50% { opacity: 0.8; }
+    }
+
+    /* 落ちる白薔薇 */
+    .falling-rose {
+      position: absolute;
+      top: -50px;
+      background-image: url('images/white-rose.png');
+      background-size: contain;
+      background-repeat: no-repeat;
+      pointer-events: none;
+      animation: fall 10s linear infinite;
+      z-index: 2;
+    }
+
+    @keyframes fall {
+      0%   { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(110vh) rotate(360deg); }
+    }
+
+    /* 文章・ブロック引用 */
+    .story-text {
+      color: #e5e7eb;
+      max-width: 80rem;
+      line-height: 1.8;
+      padding: 2rem;
+      border-radius: 16px;
+    }
+
+    .story-text p {
+      margin-bottom: 1.5em;
+    }
+
+    .story-text blockquote {
+      border-left: 4px solid #b91c1c;
+      padding-left: 1rem;
+      font-style: italic;
+      color: #f87171;
+    }
+
+    /* 立ち絵 */
+    .character-img img {
+      max-height: 80vh;
+      filter: drop-shadow(0 0 15px rgba(0,0,0,0.7));
+      position: relative;
+      z-index: 3;
+    }
+    .story-text{
+        background-color: #0000003b;
+        width: 750px !important;
+
+    }
+    .story-text p {
+    margin-bottom: 1.5em;
+    width: 100%;
+    }
+
+        .icon{
+        max-width: 5% !important;
+        max-width: auto !important;
+        margin-left: 24px !important;
+    }
+
+    .space-x-6{
+        margin-left: 100px;
+        margin-right: 100px;
+        right: 50px;
+    }
+    .space-x-6 a{
+        margin: 25px !important;
+    }
+    .md\:flex-row {
+        top: 100px;
+    }
+    .py-16 {
+    padding-top: 9rem !important;
+    padding-bottom: 11rem !important;
+    }
+
+    .px-6 {
+    padding-left: 1rem !important; 
+    padding-right: 6rem !important; 
+  }
+  </style>
+</head>
+<body class="font-sans">
+
+  <!-- ヘッダー -->
+ <header class="fixed w-full z-50 bg-black bg-opacity-50 p-4 flex justify-between items-center text-white">
+  <img src="images/nova-garia.png" alt="国のアイコン" class="icon">
+  <nav class="space-x-6">
+    <a href="index.html" class="hover:text-red-600 transition">Home</a>
+    <a href="characters.html" class="hover:text-red-600 transition">Characters</a>
+    <a href="history.html" class="hover:text-red-600 transition">History</a>
+    <a href="story.html" class="hover:text-red-600 transition">Story</a>
+  </nav>
+</header>
+
+<audio id="bgm" autoplay loop src="music/Nova Gallia À jamais.mp3"></audio>
+
+<!-- キャラクターセクション -->
+<section class="character-section min-h-screen py-16 px-6">
+
+ <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start gap-12 relative z-10">
+
+  <!-- プロフィール・物語 -->
+    <div class="md:w-1/2 story-text space-y-6">
+      <h2 class="text-4xl font-serif text-white">Lucile Petrowa</h2>
+      <p>
+        リュシル・ペトロワは三白眼で目つきが鋭く、薄い眉と色素の薄い金髪が印象的な中性的な外見を持つ。<br>
+        静かに立っているだけでは男女の区別がつかない。<br>
+        姿勢や所作には自然な威厳が漂い、民衆や兵士からは「英雄」「異常な指導者」として敬愛・恐怖される。<br>
+      </p>
+      <p>
+        彼女の言葉には理想主義と激情が込められており、
+        演説や裁判、民衆との対話では人々の心を強く揺さぶる力を持つ。<br>
+        冷静で論理的に見えるが、内面では過去の英雄を超える覚悟と国家の理想を現実にするための情熱が燃えている。<br>
+      </p>
+      <p>
+        前線視察の際は兵士たちの士気を観察しながら歩き、時折立ち止まって直接目を合わせ、短く力強い言葉で励ます。<br>
+      </p>
+      <blockquote>
+        「死を恐れる者には国の未来は託せぬ。だが、我らが覚悟の前では、恐怖も希望となる！」
+      </blockquote>
+      <p>
+        拳銃をさりげなく携え、手帳を胸元で握る仕草で「言葉と覚悟の象徴」として存在感を示した。<br>
+        民衆集会では、国旗の切れ端を掲げながら静かに演説を始める。<br>
+        声の強弱や間合いを計算し、聴衆の感情を段階的に高めていく。<br>
+        拍手や歓声に応える際も、身振りは最小限に抑えつつ、その場に居るだけで心理的影響を与える。<br>
+      </p>
+      <p>
+        外見の冷たさに反して手の内に熱を秘め、言葉・所作・象徴的な小物を駆使して民衆・兵士の心を動かす。<br>
+        見た目以上に強烈な存在感と心理的影響力を持つ、異常な英雄的指導者である。<br>
+      </p>
+      <p>
+        「命を惜しむなとは言わぬ。ただ、理想のためにあなたの魂を燃やせ。灰すら、次の光になるのだ。」<br>
+      </p>
+
+      <!-- ステータス -->
+      <div class="grid grid-cols-2 gap-4">
+        <div>年齢: 30前後</div>
+        <div>身長: 165cm</div>
+        <div>国籍: ノヴァ・ガリア連邦</div>
+        <div>役職: 政治的指導者</div>
+      </div>
+    </div>
+
+
+    <!-- 立ち絵 -->
+    <div class="md:w-1/2 flex justify-center character-img">
+      <img src="images/Lucile_syuuzin.png" alt="リュシル・ペトロワ">
+  </div>
+
+    
+  </div>
+</section>
+
+<!-- フッター -->
+  <footer class="bg-black bg-opacity-80 py-8 relative">
+    <div class="max-w-6xl mx-auto text-center text-gray-300">
+      &copy; 2026 Nova Gallia Federation. All Rights Reserved.
+    </div>
+  </footer>
+
+<!-- JSで落ちる白薔薇 -->
+<script>
+  const roseCount = 50;
+  for (let i = 0; i < roseCount; i++) {
+    const rose = document.createElement('div');
+    rose.classList.add('falling-rose');
+    const size = Math.random() * 30 + 20;
+    rose.style.width = `${size}px`;
+    rose.style.height = `${size}px`;
+    rose.style.left = `${Math.random() * 100}%`;
+    rose.style.animationDelay = `${Math.random() * 5}s`;
+    rose.style.opacity = Math.random() * 0.7 + 0.3;
+    document.body.appendChild(rose);
+  }
+
+    const links = document.querySelectorAll('nav a[data-page]');
+    const pages = document.querySelectorAll('.page');
+
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const pageId = link.getAttribute('data-page');
+
+        pages.forEach(p => p.classList.add('hidden'));
+        document.getElementById(pageId).classList.remove('hidden');
+
+        // optional: URLも更新
+        window.history.pushState({page: pageId}, '', pageId+'.html');
+      });
+    });
+
+    // 戻る/進むに対応
+    window.addEventListener('popstate', e => {
+      if(e.state && e.state.page){
+        pages.forEach(p => p.classList.add('hidden'));
+        document.getElementById(e.state.page).classList.remove('hidden');
+      }
+    });
+
+    // BGMボリューム
+    const bgm = document.getElementById('bgm');
+    bgm.volume = 0.2;
+    bgm.play();
+</script>
+</body>
+</html>
